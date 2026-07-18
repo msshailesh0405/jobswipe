@@ -6,6 +6,7 @@ import '../../models/job_model.dart';
 import '../../providers/job_provider.dart';
 import '../../providers/profile_provider.dart';
 import '../../widgets/buttons/action_button.dart';
+import '../activity/activity_screen.dart';
 import '../../widgets/cards/job_card.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -110,35 +111,30 @@ class _HomeScreenState extends State<HomeScreen> {
 
     Widget buildBottomBar() {
       return NavigationBar(
-
         selectedIndex: 0,
-
+        onDestinationSelected: (index) {
+          if (index == 1) {
+            Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (_) => const ActivityScreen(),
+              ),
+            );
+          }
+        },
         destinations: const [
-
           NavigationDestination(
-
             icon: Icon(Icons.work),
-
             label: "Jobs",
-
           ),
-
           NavigationDestination(
-
             icon: Icon(Icons.history),
-
             label: "Activity",
-
           ),
-
           NavigationDestination(
-
             icon: Icon(Icons.person),
-
             label: "Profile",
-
           ),
-
         ],
       );
     }

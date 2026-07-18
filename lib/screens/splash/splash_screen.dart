@@ -43,7 +43,7 @@ class _SplashScreenState extends State<SplashScreen> {
     return const Scaffold(
       body: Center(
         child: Text(
-          "InternLoom",
+          "JobSwipe",
           style: TextStyle(
             fontSize: 36,
             fontWeight: FontWeight.bold,

@@ -35,7 +35,8 @@ class JobModel {
     required this.id,
     required this.role,
     required this.company,
-    required this.description,
+    this.description =
+  "Design and develop Flutter applications, collaborate with cross-functional teams, write clean code, participate in code reviews, and help build scalable mobile products.",
     required this.stipend,
     required this.location,
     required this.workMode,

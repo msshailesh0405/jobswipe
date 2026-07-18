@@ -21,20 +21,14 @@ class JobProvider extends ChangeNotifier {
   List<JobModel> get savedJobs =>
       _jobs.where((e) => e.isSaved).toList();
 
-  void apply(JobModel job){
-
+  void apply(JobModel job) {
     job.status = JobStatus.applied;
-
     notifyListeners();
-
   }
 
-  void skip(JobModel job){
-
+  void skip(JobModel job) {
     job.status = JobStatus.skipped;
-
     notifyListeners();
-
   }
 
   void withdraw(JobModel job){
