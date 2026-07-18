@@ -44,7 +44,7 @@ Resolve any issues shown before proceeding.
 # Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/jobswipe.git
+git clone (https://github.com/msshailesh0405/jobswipe.git)
 ```
 
 Navigate into the project:
